@@ -63,11 +63,14 @@ static func _normalize_entities(data, result):
 
 static func _normalize_animations(entity, ent, obj_info):
 	for anim in entity.get("animation", []):
+		var looping_raw = anim.get("looping", "true")
+		var looping = looping_raw == "true"
 		ent.animations.append({
 			name = anim["name"],
 			length = anim["length"] / 1000.0,
 			mainline = anim.get("mainline", {}),
-			timeline = anim.get("timeline", [])
+			timeline = anim.get("timeline", []),
+			looping = looping
 		})
 
 		for timeline in anim.get("timeline", []):

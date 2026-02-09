@@ -1,9 +1,7 @@
 class_name SpriterBuilder
 
 static func build_scene(data: Dictionary) -> Array[PackedScene]:
-	# New scene to add every entity on Spriter
 	var scenes: Array[PackedScene] = []
-	# Loop through entities array
 	for entity in data.get("entities", []):
 		var root = _create_entity_root(entity)
 		_build_static_pose(data, entity, root)
@@ -22,7 +20,6 @@ static func _create_entity_root(entity: Dictionary) -> Node2D:
 	var skeleton = Skeleton2D.new()
 	skeleton.name = "Skeleton"
 	skeleton.set_meta("path",NodePath("Skeleton"))
-	#root.add_child(skeleton)
 	
 	var slots = Node2D.new()
 	slots.z_as_relative = false
@@ -30,11 +27,19 @@ static func _create_entity_root(entity: Dictionary) -> Node2D:
 	slots.name = "Slots"
 	root.add_child(slots)
 
-	# guardamos referencia
 	root.set_meta("skeleton", skeleton)
 	root.set_meta("slots", slots)
 	
 	return root
+
+static func spriter_curve_to_godot(curves: String) -> Animation.InterpolationType:
+	if "instant" in curves:
+		return Animation.INTERPOLATION_NEAREST
+	if "bezier" in curves:
+		return Animation.INTERPOLATION_CUBIC
+	if "cubic" in curves or "quadratic" in curves:
+		return Animation.INTERPOLATION_CUBIC
+	return Animation.INTERPOLATION_LINEAR
 
 static func _build_static_pose(
 	data: Dictionary,
@@ -89,7 +94,6 @@ static func _build_static_pose(
 	anim_player.add_animation_library("", library)
 	
 	for animat in animations:
-		#var tracks = {}
 		var tracks = {
 			"bone": {},
 			"obj": {}
@@ -112,15 +116,12 @@ static func _build_static_pose(
 			"bone": {},
 			"obj": {}
 		}
-		# Recorro los keyframes
 		var last_rot = {
 			"bone": {},
 			"obj": {}
 		}
 		for main_kindex in m_keys.size():
-			#for main_key in m_keys:
 			var main_key = m_keys[main_kindex]
-			# Obtengo los keyframes de huesos
 			var key_time = float(main_key.get("time",0))
 			var bone_refs = main_key.get("bone_ref",[])
 			var obj_refs = main_key.get("object_ref",[])
@@ -136,10 +137,11 @@ static func _build_static_pose(
 				if ttype == "bone" and tkeys.size() > bone_key:
 					var tkey = tkeys[bone_key]
 					var is_first = not last_rot["bone"].has(bone_id)
-
+					
+					var curve = tkey.get("curve_type", "linear")
+					var interpolation : Animation.InterpolationType = spriter_curve_to_godot(curve)
 					var bone = tkey.get("bone",{})
-					# Transformación
-					var spin =  int(tkey.get("spin",1)) # -1 para girar antihorario, 0 girar horario
+					var spin =  int(tkey.get("spin",1))
 					var angle = float(bone.get("angle",0.0))
 					var target_rot = -deg_to_rad(angle)
 					var prev_rot = last_rot["bone"].get(bone_id, target_rot)
@@ -152,14 +154,19 @@ static func _build_static_pose(
 					var rbone = bone_nodes.get(str(bone_id))
 					if rbone == null:
 						continue
-					#var btrack = _ensure_bone_tracks(animation,tracks,bone_id,rbone)
+					var base_length = rbone.get_meta("base_length")
+					var parent_sx = 1.0
+					if rbone.get_parent() is Bone2D:
+						parent_sx = rbone.get_parent().get_meta("scale_x", 1.0)
+					var length = base_length * abs(parent_sx)
 					var btrack = _ensure_bone_tracks(animation, tracks["bone"], bone_id, rbone)
-					animation.track_insert_key(btrack.pos,time, Vector2(obx, -oby))
+					if btrack.len != null:
+						animation.track_insert_key(btrack.len, time, length)
+						animation.track_set_interpolation_type(btrack.len,interpolation)
 					
 					var fixed_rot: float
-
+					
 					if is_first:
-						# PRIMER KEYFRAME → valor directo, SIN acumulación
 						fixed_rot = target_rot
 					else:
 						fixed_rot = spriter_fix_angle(
@@ -167,19 +174,32 @@ static func _build_static_pose(
 							target_rot,
 							spin
 						)
+					var fixed_pos = Vector2(
+						obx * parent_sx,
+						-oby * parent_sx
+					)
 					
+					rbone.scale = Vector2.ONE
+					
+					if sx < 0:
+						rbone.rotation += PI
+										
 					last_rot["bone"][bone_id] = fixed_rot
 					animation.track_insert_key(btrack.rot, time, fixed_rot)
+					animation.track_insert_key(btrack.pos,time,fixed_pos)
 					
+					animation.track_set_interpolation_type(btrack.pos,interpolation)
+					animation.track_set_interpolation_type(btrack.rot,interpolation)
+
 					if not first_keys["bone"].has(bone_id):
 						first_keys["bone"][bone_id] = {
-							"pos": Vector2(obx, -oby),
+							"pos" : fixed_pos,
 							"rot": fixed_rot,
 							"spin": spin
 						}
 
 					last_keys["bone"][bone_id] = {
-						"pos": Vector2(obx, -oby),
+						"pos": fixed_pos,
 						"rot": fixed_rot,
 						"spin": spin
 					}
@@ -195,7 +215,7 @@ static func _build_static_pose(
 				if ttype == "sprite" and tkeys.size() > obj_key:
 					var tkey = tkeys[obj_key]
 					var obj = tkey.get("object",{})
-					var spin =  int(tkey.get("spin",1)) # -1 para girar antihorario, 0 girar horario
+					var spin =  int(tkey.get("spin",1))
 					var angle = float(obj.get("angle",0.0))
 					var target_rot = -deg_to_rad(angle)
 					var prev_rot = last_rot["obj"].get(timeline_id, target_rot)
@@ -219,9 +239,19 @@ static func _build_static_pose(
 						continue
 					robj.z_as_relative = false
 					robj.y_sort_enabled = false
+					
+					var parent_sx = 1.0
+					var parent = robj.get_parent()
+
+					if parent is Bone2D:
+						parent_sx = parent.get_meta("scale_x", 1.0)
+					var fixed_obj_pos = Vector2(
+						obx * parent_sx,
+						-oby * parent_sx
+					)
+					
 					var otrack = _ensure_obj_tracks(animation, tracks["obj"], timeline_id, robj)
-					animation.track_insert_key(otrack.pos,time, Vector2(obx, -oby))
-					animation.track_insert_key(otrack.scale,time, Vector2(sx, sy))
+					animation.track_insert_key(otrack.pos,time,fixed_obj_pos)
 					animation.track_insert_key(otrack.z_index,time,z_index)
 					animation.track_insert_key(otrack.flip_h, time, flip_h)
 					animation.track_insert_key(otrack.flip_v, time, flip_v)
@@ -240,16 +270,16 @@ static func _build_static_pose(
 					
 					if not first_keys["obj"].has(timeline_id):
 						first_keys["obj"][timeline_id] = {
-							"pos": Vector2(obx, -oby),
+							"pos": fixed_obj_pos,
 							"rot": fixed_rot,
-							"scale": Vector2(sx, sy),
+							"scale": Vector2.ONE,
 							"spin": spin
 						}
 
 					last_keys["obj"][timeline_id] = {
-						"pos": Vector2(obx, -oby),
+						"pos": fixed_obj_pos,
 						"rot": fixed_rot,
-						"scale": Vector2(sx, sy),
+						"scale": Vector2.ONE,
 						"spin": spin
 					}
 		if looping:
@@ -270,6 +300,9 @@ static func _build_static_pose(
 				
 				animation.track_insert_key(btrack.pos, end_time, first.pos)
 				animation.track_insert_key(btrack.rot, end_time, first.rot)
+				
+				if btrack.len != null and first.has("len"):
+					animation.track_insert_key(btrack.len, end_time, first.len)
 			for obj_id in first_keys["obj"].keys():
 				var otrack = tracks["obj"].get(obj_id)
 				if otrack == null:
@@ -284,14 +317,12 @@ static func _build_static_pose(
 				)
 
 				animation.track_insert_key(otrack.pos, end_time, first.pos)
-				animation.track_insert_key(otrack.scale, end_time, first.scale)
 				animation.track_insert_key(otrack.rot, end_time, first.rot)
 		library.add_animation(animat.get("name", "anim"), animation)
 
 static func spriter_fix_angle(prev: float, raw: float, spin: int) -> float:
-	var delta := wrapf(raw - prev, -PI, PI)
+	var delta = wrapf(raw - prev, -PI, PI)
 
-	# si spin contradice el delta corto, IGNORARLO
 	if spin > 0 and delta < 0.0:
 		pass
 	elif spin < 0 and delta > 0.0:
@@ -349,11 +380,22 @@ static func _ensure_bone_tracks(
 		var rot = animation.add_track(Animation.TYPE_VALUE)
 		animation.track_set_path(rot, str(path, ":rotation"))
 		
+		
+		var len_track = -1
+		var end: Bone2D = bone.get_meta("end_node")
+		if end:
+			var end_path = NodePath(str(parent.get_meta("path","Skeleton/%s" % end.name),"/",bone.name,"/",end.name))
+			len_track = animation.add_track(Animation.TYPE_VALUE)
+			animation.track_set_path(len_track, str(end_path, ":position:x"))
+			
+			var base_length = bone.get_meta("base_length")
+			var scale_x = bone.get_meta("scale_x")
+			
 		tracks[bone_id] = {
 			"pos": pos,
-			"rot": rot
+			"rot": rot,
+			"len": len_track if end else null
 		}
-
 	return tracks.get(bone_id,{})
 
 static func _ensure_obj_tracks(
@@ -368,7 +410,6 @@ static func _ensure_obj_tracks(
 		var parent = obj.get_parent()
 		
 		var path : NodePath
-		# Si el padre ya tiene path (bone o Slots)
 		if parent.has_meta("path"):
 			path = NodePath("%s/%s" % [parent.get_meta("path"), obj.name])
 		else:
@@ -380,9 +421,6 @@ static func _ensure_obj_tracks(
 
 		var rot = animation.add_track(Animation.TYPE_VALUE)
 		animation.track_set_path(rot, str(path, ":rotation"))
-		
-		var scale = animation.add_track(Animation.TYPE_VALUE)
-		animation.track_set_path(scale, str(path, ":scale"))
 		
 		var ztrack = animation.add_track(Animation.TYPE_VALUE)
 		animation.track_set_interpolation_type(ztrack,Animation.INTERPOLATION_NEAREST)
@@ -407,7 +445,6 @@ static func _ensure_obj_tracks(
 		tracks[obj_id] = {
 			"pos": pos,
 			"rot": rot,
-			"scale": scale,
 			"z_index" : ztrack,
 			"tex": tex_track,
 			"flip_h": flip_h_track,
@@ -441,7 +478,6 @@ static func _build_objects(
 			continue
 
 		var parent: Node2D = slots
-
 		if ref.has("parent") and bone_nodes.has("%d" % ref.parent):
 			parent = bone_nodes["%d" % ref.parent]
 
@@ -453,7 +489,6 @@ static func _build_objects(
 			z_index
 		)
 
-		#sprite.name = str(timeline_id)
 		slot_nodes[str(timeline_id)] = sprite
 
 		z = z_index + 1
@@ -485,46 +520,73 @@ static func _create_bones(
 		var bone_data = bone_key.get("bone",{})
 		var binfo = bone_info[tl_name]
 				
-		bone.position = Vector2(bone_data.get("x",0),-bone_data.get("y",0))
-		bone.rotation = -(bone_data.get("angle",0) / 180) * PI
+		
 		var sx = float(bone_data.get("scale_x", 1.0))
 		var sy = float(bone_data.get("scale_y", 1.0))
+		var parent_sx = 1.0
+		var parent_sy = 1.0
+		var has_parent = bref.has("parent")
+		if has_parent:
+			var parent_id = int(bref.parent)
+			var parent_bone: Bone2D = bone_nodes["%d" % parent_id]
+			parent_sx = parent_bone.get_meta("scale_x", 1.0)
+			parent_sy = parent_bone.get_meta("scale_y",1.0)
+		var base_length = binfo.get("length",1)
+		var scale_x = sx * parent_sx
 		
-		bone.length = binfo.get("length",1)
-		bone.rest = bone.transform
-		bone.set_autocalculate_length_and_angle(false)
-		_ensure_parent_end(bone,bone_nodes)
+		var local_pos = Vector2(bone_data.get("x",0),-bone_data.get("y",0))
 		
-		if bref.has("parent"):
+		var pos_sx = local_pos.x * parent_sx
+		var pos_sy = local_pos.y * parent_sy
+		
+		var dir = Vector2(0,1)
+		var perp = Vector2(1,0)
+		
+		var bone_pos = perp * pos_sx + dir * pos_sy
+		
+		bone.position = bone_pos
+		
+		bone.rotation = -(bone_data.get("angle",0) / 180) * PI
+		bone.length = base_length * abs(scale_x)
+		bone.set_meta("scale_x", scale_x)
+		bone.set_meta("scale_y", sy * parent_sy)
+		bone.set_meta("base_length", base_length)
+		bone.scale = Vector2.ONE
+
+		if scale_x < 0:
+			bone.rotation += PI
+		
+		if has_parent:
 			var parent_id = int(bref.parent)
 			var parent_bone: Bone2D = bone_nodes["%d" % parent_id]
 			
-			#_ensure_parent_end(parent_bone,bone_nodes)
 			parent_bone.add_child(bone)
 		else:
-			skeleton.add_child(bone)
+			skeleton.add_child(bone)	
+		
+		bone.set_autocalculate_length_and_angle(false)
+		_ensure_parent_end(bone,bone_nodes)
+		bone.rest = bone.transform
 		bone_nodes["%d" % bone_id] = bone
 		
 	return bone_nodes
-
-static func _ensure_parent_end(parent: Bone2D, bone_nodes:Dictionary):
-	if parent.get_meta("is_end", false):
-		return
 	
-	var end_name = parent.name + "_end"
-	if parent.has_node(end_name):
+static func _ensure_parent_end(parent: Bone2D, bone_nodes:Dictionary) -> void:
+	if parent.has_meta("end_node"):
 		return
 
 	var end = Bone2D.new()
 	end.name = parent.name + "_end"
 	end.position = Vector2(parent.length, 0)
 	end.set_autocalculate_length_and_angle(false)
-	end.set_length(1)
-	end.rest = end.transform
 	end.set_meta("is_end", true)
-	parent.add_child(end)
-	bone_nodes[end.name] = end
 
+	parent.add_child(end)
+	parent.set_meta("end_node", end)
+
+	end.rest = end.transform
+	bone_nodes[end.name] = end
+	
 static func _create_sprite_from_object(
 	data: Dictionary,
 	obj: Dictionary,
@@ -545,21 +607,38 @@ static func _create_sprite_from_object(
 	sprite.z_as_relative = false
 	sprite.y_sort_enabled = false
 	
-	var pos : Vector2 = key.get("position")
-	sprite.position = pos
-	
+	var local_pos : Vector2 = key.get("position")
 	var rot = key.get("rotation")
+	
 	var sscale: Vector2 = key.get("scale", Vector2.ONE)
+	
+	var bone_sx = 1.0
+	var bone_sy = 1.0
+	if parent is Bone2D:
+		bone_sx = parent.get_meta("scale_x",1.0)
+		bone_sy = parent.get_meta("scale_y",1.0)
+	var scale_x = abs(sscale.x) * abs(bone_sx)
+	var scale_y = abs(sscale.y) * abs(bone_sy)
+
+	var pos_sx = local_pos.x * bone_sx
+	var pos_sy = local_pos.y * bone_sy
+	
+	var dir  = Vector2(0, 1)
+	var perp = Vector2(1, 0)
+
+	var bone_pos = perp * pos_sx + dir * pos_sy
+
+	sprite.position = bone_pos
 
 	sprite.rotation = rot
-	sprite.scale = Vector2(abs(sscale.x), abs(sscale.y))
+	sprite.scale = Vector2(scale_x, scale_y)
+						
 	sprite.flip_h = sscale.x < 0
 	sprite.flip_v = sscale.y < 0
 	
-	sprite.z_index = z_index #* 10 + key.get("z_index", 0)
+	sprite.z_index = z_index
 	var spr = key.get("sprite")
 	if spr != null:
-		#_apply_texture(data, sprite, spr)
 		_apply_sprite(sprite, data, spr.folder, spr.file)
 	
 	parent.add_child(sprite)
@@ -577,11 +656,9 @@ static func _apply_texture(data: Dictionary, sprite: Sprite2D, spr: Dictionary) 
 
 	var size: Vector2 = sprite_data.size
 	var pivot: Vector2 = sprite_data.pivot
-	#sprite.flip_v = true
 	sprite.offset = Vector2(
 		-size.x * pivot.x,
 		size.y * (pivot.y - 1.0)
-		#-size.y * pivot.y
 	)
 
 static func _apply_sprite(sprite: Sprite2D, data: Dictionary, folder: int, file: int) -> void:
@@ -612,7 +689,7 @@ static func _load_texture(data: Dictionary, sprite_id: String) -> Dictionary:
 	var info = files[sprite_id]
 
 	var base_path: String = data.get("base_path", "res://")
-	var relative_path: String = info.path # ej: "eye.png" o "Head/Head.png"
+	var relative_path: String = info.path
 
 	var full_path = base_path.path_join(relative_path)
 	
@@ -631,29 +708,3 @@ static func _load_texture(data: Dictionary, sprite_id: String) -> Dictionary:
 		"size": info.size,
 		"path": relative_path
 	}
-
-
-
-
-'''static func _load_texture(data: Dictionary, sprite_id: String) -> Dictionary:
-	var files = data.get("sprites", {})
-
-	if not files.has(sprite_id):
-		push_warning("Sprite no encontrado: " + sprite_id)
-		return {}
-
-	var info = files[sprite_id]
-	var base_path = data.get("base_path", "")
-	var path = base_path + "/" + info.path
-
-	var tex = load(path)
-	if tex == null:
-		push_warning("No se pudo cargar: " + path)
-		return {}
-
-	return {
-		texture = tex,
-		pivot = info.pivot,
-		size = info.size
-	}
-'''
