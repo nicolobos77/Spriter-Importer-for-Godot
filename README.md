@@ -4,7 +4,6 @@ A Godot plugin that imports Spriter (.scon) models and converts them into playab
 ```
 ⚠️ Work in progress
 This plugin currently supports skeletons, sprites, and simple animations.
-Bone scaling is not implemented yet.
 ```
 # Features
 
@@ -25,8 +24,6 @@ Bone scaling is not implemented yet.
 - Compatible with animation signals such as animation_finished
 
 # Current Limitations
-
-- ❌ Bone scaling is not supported
 
 - ❌ Advanced animation features may not work yet
 
@@ -104,8 +101,6 @@ func _animation_end(anim_name : String) -> void:
 # Roadmap
 
 - Planned improvements:
-
-  - Bone scaling support
 
   - Better animation accuracy
 
