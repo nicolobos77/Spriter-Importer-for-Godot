@@ -1,0 +1,1840 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spriter_data scml_version="1.0" generator="BrashMonkey Spriter" generator_version="r11">
+    <folder id="0" name="Head">
+        <file id="0" name="Head/Head.png" width="1080" height="990" pivot_x="0.5" pivot_y="0.05"/>
+        <file id="1" name="Head/Neck.png" width="120" height="220" pivot_x="0.5" pivot_y="0.075"/>
+    </folder>
+    <folder id="1" name="Body">
+        <file id="0" name="Body/Body.png" width="840" height="960" pivot_x="0.504926" pivot_y="0.12069"/>
+    </folder>
+    <folder id="2" name="Hat">
+        <file id="0" name="Hat/Hat.png" width="640" height="440" pivot_x="0.5" pivot_y="0.05"/>
+        <file id="1" name="Hat/Hat Blue.png" width="640" height="440" pivot_x="0.5" pivot_y="0.05"/>
+    </folder>
+    <folder id="3" name="Eye">
+        <file id="0" name="Eye/Eye.png" width="270" height="270" pivot_x="0.5" pivot_y="0.5"/>
+    </folder>
+    <folder id="4" name="Mouth">
+        <file id="0" name="Mouth/Mouth.png" width="670" height="150" pivot_x="0.5" pivot_y="0"/>
+    </folder>
+    <folder id="5" name="Arm">
+        <file id="0" name="Arm/Arm.png" width="670" height="160" pivot_x="0.07" pivot_y="0.6"/>
+        <file id="1" name="Arm/Hand.png" width="310" height="250" pivot_x="0.493548" pivot_y="0.84"/>
+        <file id="2" name="Arm/Forearm.png" width="690" height="180" pivot_x="0.066667" pivot_y="0.466667"/>
+        <file id="3" name="Arm/Finger.png" width="130" height="100" pivot_x="0.084615" pivot_y="0.55"/>
+    </folder>
+    <folder id="6" name="Foot">
+        <file id="0" name="Foot/Foot.png" width="510" height="240" pivot_x="0.24" pivot_y="0.5"/>
+    </folder>
+    <folder id="7" name="Snd">
+        <file id="0" name="Snd/Click.wav" type="sound"/>
+    </folder>
+    <entity id="0" name="Skeleton">
+        <obj_info name="bone_body" type="bone" w="840.921" h="10"/>
+        <obj_info name="bone_neck" type="bone" w="168.182" h="10"/>
+        <obj_info name="bone_head" type="bone" w="945.553" h="10"/>
+        <obj_info name="bone_arm_right" type="bone" w="604.409" h="10"/>
+        <obj_info name="bone_forearm_right" type="bone" w="593.212" h="10"/>
+        <obj_info name="bone_hand_right" type="bone" w="194.341" h="10"/>
+        <obj_info name="bone_finger_3_right" type="bone" w="103.652" h="10"/>
+        <obj_info name="bone_finger_2_right" type="bone" w="120.347" h="10"/>
+        <obj_info name="bone_finger_1_right" type="bone" w="109.091" h="10"/>
+        <obj_info name="bone_thumb_right" type="bone" w="93.7069" h="10"/>
+        <obj_info name="bone_hat" type="bone" w="429.937" h="10"/>
+        <obj_info name="bone_arm_left" type="bone" w="585.734" h="10"/>
+        <obj_info name="bone_forearm_left" type="bone" w="624.697" h="10"/>
+        <obj_info name="bone_hand_left" type="bone" w="204.854" h="10"/>
+        <obj_info name="bone_finger_3_left" type="bone" w="113.963" h="10"/>
+        <obj_info name="bone_finger_2_left" type="bone" w="110.829" h="10"/>
+        <obj_info name="bone_ringer_1_left" type="bone" w="113.138" h="10"/>
+        <obj_info name="bone_thumb_left" type="bone" w="108.278" h="10"/>
+        <obj_info name="bone_leg_1_right" type="bone" w="902.072" h="10"/>
+        <obj_info name="bone_leg_2_right" type="bone" w="956.883" h="10"/>
+        <obj_info name="bone_foot_right" type="bone" w="394.588" h="10"/>
+        <obj_info name="bone_leg_1_left" type="bone" w="908.323" h="10"/>
+        <obj_info name="bone_leg_2_left" type="bone" w="941.608" h="10"/>
+        <obj_info name="bone_foot_left" type="bone" w="391.312" h="10"/>
+        <character_map id="0" name="Blue Hat">
+            <map folder="2" file="0" target_folder="2" target_file="1"/>
+        </character_map>
+        <animation id="0" name="Stand" length="300" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="0"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="0"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="1" time="100">
+                    <bone_ref id="0" timeline="27" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="1"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="1"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="1"/>
+                    <bone_ref id="21" timeline="48" key="1"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="1"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="1"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="2" time="200">
+                    <bone_ref id="0" timeline="27" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="1"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="1"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="1"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="1"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="1"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="1"/>
+                    <bone_ref id="21" timeline="48" key="1"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="1"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="1"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="Head">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="20.574575" y="-5.773147" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="Neck">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-20.13961" y="-7.24026" angle="270"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="Body">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-0.517408" y="-3.2114" angle="270.309704"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="Hat">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" x="20.634333" y="-27.028679" angle="274.955534" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="Eye_Right">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="507.984081" y="225.880891" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="Eye_Left">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="514.969422" y="-258.435982" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="Mouth">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" x="116.96999" y="-18.377715" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="Arm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="7.688128" y="-10.240866" angle="2.219214" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="Arm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="26.492663" y="-0.786234" angle="2.114183" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="Forearm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="10.508108" y="9.678102" angle="356.649178" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="Forearm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="22.265922" y="20.322595" angle="355.72815"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="Hand_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="10.937493" y="9.887289" angle="90.33546" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="Hand_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="13.894907" y="7.01369" angle="89.175585" scale_x="-1"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="Finger_3_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="1.865348" y="2.544551" angle="0.905787" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="Finger_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="10.129087" y="3.490815" angle="1.10312"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="Finger_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="6.004489" y="5.611672" angle="3.423871" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="16" name="Thumb_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-6.647923" y="-1.568849" angle="358.014541"/>
+                </key>
+            </timeline>
+            <timeline id="17" name="Thumb_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-0.389084" y="-1.952796" angle="3.051431"/>
+                </key>
+            </timeline>
+            <timeline id="18" name="Finger_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.131131" y="4.899952" angle="2.310942" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="19" name="Finger_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="4.423107" y="5.009143" angle="1.769191"/>
+                </key>
+            </timeline>
+            <timeline id="20" name="Finger_3_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.846712" y="2.200933" angle="4.283654" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="21" name="Leg_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="50.050788" y="11.668784" angle="0.155041" scale_x="1.415622"/>
+                </key>
+            </timeline>
+            <timeline id="22" name="Leg_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="38.690111" y="13.24723" angle="0.272384" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="23" name="Leg_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-4.199236" y="2.350995" angle="357.363431" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="24" name="Leg_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-21.426547" y="2.281767" angle="359.34291" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="25" name="Foot_Left">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="15.926767" y="9.671739" angle="10.304846" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="26" name="Foot_Right">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="20.052541" y="9.408538" angle="8.746162" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="27" obj="0" name="bone_body" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-9.090909" y="-981.818182" angle="89.690296"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <bone x="17.575758" y="-1355.151515" angle="89.690296"/>
+                </key>
+            </timeline>
+            <timeline id="28" obj="1" name="bone_neck" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="840.921376" y="-0" angle="0.309704"/>
+                </key>
+            </timeline>
+            <timeline id="29" obj="2" name="bone_head" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="168.181818" y="-0" angle="359.173676"/>
+                </key>
+            </timeline>
+            <timeline id="30" obj="3" name="bone_arm_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="757.065107" y="376.824962" angle="151.045839"/>
+                </key>
+                <key id="1" time="200">
+                    <bone x="757.065107" y="376.824962" angle="47.701922"/>
+                </key>
+            </timeline>
+            <timeline id="31" obj="4" name="bone_forearm_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="604.408734" y="-0" angle="14.162766"/>
+                </key>
+                <key id="1" time="200">
+                    <bone x="604.408734" y="-0" angle="330.877126"/>
+                </key>
+            </timeline>
+            <timeline id="32" obj="5" name="bone_hand_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="593.212295" angle="4.3168"/>
+                </key>
+            </timeline>
+            <timeline id="33" obj="6" name="bone_finger_3_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.358143" y="-109.715736" angle="355.529179"/>
+                </key>
+            </timeline>
+            <timeline id="34" obj="7" name="bone_finger_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="203.27179" y="1.701019" angle="359.898771"/>
+                </key>
+            </timeline>
+            <timeline id="35" obj="8" name="bone_finger_1_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.570771" y="107.802089" angle="10.784298"/>
+                </key>
+            </timeline>
+            <timeline id="36" obj="9" name="bone_thumb_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="116.945067" y="114.818793" angle="114.820541"/>
+                </key>
+            </timeline>
+            <timeline id="37" obj="10" name="bone_hat" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="717.750232" y="350.286509" angle="33.695003" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="38" obj="11" name="bone_arm_left" object_type="bone">
+                <key id="0">
+                    <bone x="764.867731" y="-385.914568" angle="215.451374"/>
+                </key>
+                <key id="1" time="200" spin="-1">
+                    <bone x="764.867731" y="-385.914568" angle="299.692474"/>
+                </key>
+            </timeline>
+            <timeline id="39" obj="12" name="bone_forearm_left" object_type="bone">
+                <key id="0">
+                    <bone x="577.707066" y="-1.970082" angle="345.50237"/>
+                </key>
+                <key id="1" time="200" spin="-1">
+                    <bone x="577.707066" y="-1.970082" angle="45.22372"/>
+                </key>
+            </timeline>
+            <timeline id="40" obj="13" name="bone_hand_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="616.600759" y="-7.390034" angle="2.548486"/>
+                </key>
+            </timeline>
+            <timeline id="41" obj="14" name="bone_finger_3_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="193.021401" y="115.982869" angle="2.809258"/>
+                </key>
+            </timeline>
+            <timeline id="42" obj="15" name="bone_finger_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="206.258148" y="20.265122" angle="357.705174"/>
+                </key>
+            </timeline>
+            <timeline id="43" obj="16" name="bone_ringer_1_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="189.858864" y="-88.867903" angle="344.46621"/>
+                </key>
+            </timeline>
+            <timeline id="44" obj="17" name="bone_thumb_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="132.98421" y="-110.801626" angle="253.187002"/>
+                </key>
+            </timeline>
+            <timeline id="45" obj="18" name="bone_leg_1_right" object_type="bone">
+                <key id="0">
+                    <bone x="-204.444444" y="-967.777778" angle="267.414366" scale_x="1"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="-197.777778" y="-1301.111111" angle="293.467707" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="46" obj="19" name="bone_leg_2_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="889.211042" y="-0.797204" angle="353.29479"/>
+                </key>
+                <key id="1" time="100">
+                    <bone x="889.211042" y="-0.797204" angle="291.50428"/>
+                </key>
+            </timeline>
+            <timeline id="47" obj="20" name="bone_foot_right" object_type="bone">
+                <key id="0">
+                    <bone x="952.101811" y="-1.463084" angle="90.794888"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="952.101811" y="-1.463084" angle="125.974171"/>
+                </key>
+            </timeline>
+            <timeline id="48" obj="21" name="bone_leg_1_left" object_type="bone">
+                <key id="0">
+                    <bone x="185" y="-970" angle="278.041394"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="225" y="-1330" angle="304.252761"/>
+                </key>
+            </timeline>
+            <timeline id="49" obj="22" name="bone_leg_2_left" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="897.616082" y="-3.220221" angle="346.826128"/>
+                </key>
+                <key id="1" time="100">
+                    <bone x="897.616082" y="-3.220221" angle="284.995528"/>
+                </key>
+            </timeline>
+            <timeline id="50" obj="23" name="bone_foot_left" object_type="bone">
+                <key id="0">
+                    <bone x="936.616205" y="-0.292054" angle="84.803711" scale_x="1"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="936.616205" y="-0.292054" angle="118.988821" scale_x="1"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="1" name="Click" length="100" interval="100" looping="false">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="0"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="0"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="1" time="50">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="1"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="0"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="0"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="Head">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="20.574575" y="-5.773147" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="Neck">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-20.13961" y="-7.24026" angle="270"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="Body">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-0.517408" y="-3.2114" angle="270.309704"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="Hat">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" x="20.634333" y="-27.028679" angle="274.955534" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="Eye_Right">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="507.984081" y="225.880891" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="Eye_Left">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="514.969422" y="-258.435982" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="Mouth">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" x="116.96999" y="-18.377715" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="Arm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="7.688128" y="-10.240866" angle="2.219214" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="Arm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="26.492663" y="-0.786234" angle="2.114183" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="Forearm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="10.508108" y="9.678102" angle="356.649178" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="Forearm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="22.265922" y="20.322595" angle="355.72815"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="Hand_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="10.937493" y="9.887289" angle="90.33546" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="Hand_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="13.894907" y="7.01369" angle="89.175585" scale_x="-1"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="Finger_3_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="1.865348" y="2.544551" angle="0.905787" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="Finger_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="10.129087" y="3.490815" angle="1.10312"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="Finger_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="6.004489" y="5.611672" angle="3.423871" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="16" name="Thumb_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-6.647923" y="-1.568849" angle="358.014541"/>
+                </key>
+            </timeline>
+            <timeline id="17" name="Thumb_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-0.389084" y="-1.952796" angle="3.051431"/>
+                </key>
+            </timeline>
+            <timeline id="18" name="Finger_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.131131" y="4.899952" angle="2.310942" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="19" name="Finger_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="4.423107" y="5.009143" angle="1.769191"/>
+                </key>
+            </timeline>
+            <timeline id="20" name="Finger_3_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.846712" y="2.200933" angle="4.283654" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="21" name="Leg_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="50.050788" y="11.668784" angle="0.155041" scale_x="1.415622"/>
+                </key>
+            </timeline>
+            <timeline id="22" name="Leg_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="38.690111" y="13.24723" angle="0.272384" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="23" name="Leg_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-4.199236" y="2.350995" angle="357.363431" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="24" name="Leg_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-21.426547" y="2.281767" angle="359.34291" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="25" name="Foot_Left">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="15.926767" y="9.671739" angle="10.304846" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="26" name="Foot_Right">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="20.052541" y="9.408538" angle="8.746162" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="27" obj="0" name="bone_body" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-9.090909" y="-981.818182" angle="89.690296"/>
+                </key>
+            </timeline>
+            <timeline id="28" obj="1" name="bone_neck" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="840.921376" y="-0" angle="0.309704"/>
+                </key>
+            </timeline>
+            <timeline id="29" obj="2" name="bone_head" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="168.181818" y="-0" angle="359.173676"/>
+                </key>
+            </timeline>
+            <timeline id="30" obj="3" name="bone_arm_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="757.065107" y="376.824962" angle="151.045839"/>
+                </key>
+            </timeline>
+            <timeline id="31" obj="4" name="bone_forearm_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="604.408734" y="-0" angle="14.162766"/>
+                </key>
+            </timeline>
+            <timeline id="32" obj="5" name="bone_hand_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="593.212295" angle="4.3168"/>
+                </key>
+            </timeline>
+            <timeline id="33" obj="6" name="bone_finger_3_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.358143" y="-109.715736" angle="355.529179"/>
+                </key>
+            </timeline>
+            <timeline id="34" obj="7" name="bone_finger_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="203.27179" y="1.701019" angle="359.898771"/>
+                </key>
+            </timeline>
+            <timeline id="35" obj="8" name="bone_finger_1_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.570771" y="107.802089" angle="10.784298"/>
+                </key>
+            </timeline>
+            <timeline id="36" obj="9" name="bone_thumb_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="116.945067" y="114.818793" angle="114.820541"/>
+                </key>
+            </timeline>
+            <timeline id="37" obj="10" name="bone_hat" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="717.750232" y="350.286509" angle="33.695003" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="38" obj="11" name="bone_arm_left" object_type="bone">
+                <key id="0">
+                    <bone x="764.867731" y="-385.914568" angle="215.451374"/>
+                </key>
+                <key id="1" time="50" spin="-1">
+                    <bone x="764.867731" y="-385.914568" angle="257.780704"/>
+                </key>
+            </timeline>
+            <timeline id="39" obj="12" name="bone_forearm_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="577.707066" y="-1.970082" angle="345.50237"/>
+                </key>
+                <key id="1" time="50" spin="0">
+                    <bone x="588.037096" y="-4.552552" angle="345.50237"/>
+                </key>
+            </timeline>
+            <timeline id="40" obj="13" name="bone_hand_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="616.600759" y="-7.390034" angle="2.548486"/>
+                </key>
+            </timeline>
+            <timeline id="41" obj="14" name="bone_finger_3_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="193.021401" y="115.982869" angle="2.809258"/>
+                </key>
+            </timeline>
+            <timeline id="42" obj="15" name="bone_finger_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="206.258148" y="20.265122" angle="357.705174"/>
+                </key>
+            </timeline>
+            <timeline id="43" obj="16" name="bone_ringer_1_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="189.858864" y="-88.867903" angle="344.46621"/>
+                </key>
+            </timeline>
+            <timeline id="44" obj="17" name="bone_thumb_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="132.98421" y="-110.801626" angle="253.187002"/>
+                </key>
+            </timeline>
+            <timeline id="45" obj="18" name="bone_leg_1_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-204.444444" y="-967.777778" angle="267.414366" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="46" obj="19" name="bone_leg_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="889.211042" y="-0.797204" angle="353.29479"/>
+                </key>
+            </timeline>
+            <timeline id="47" obj="20" name="bone_foot_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="952.101811" y="-1.463084" angle="90.794888"/>
+                </key>
+            </timeline>
+            <timeline id="48" obj="21" name="bone_leg_1_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="185" y="-970" angle="278.041394"/>
+                </key>
+            </timeline>
+            <timeline id="49" obj="22" name="bone_leg_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="897.616082" y="-3.220221" angle="346.826128"/>
+                </key>
+            </timeline>
+            <timeline id="50" obj="23" name="bone_foot_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="936.616205" y="-0.292054" angle="84.803711" scale_x="1"/>
+                </key>
+            </timeline>
+            <soundline id="-1" name="Click">
+                <key id="0" time="40">
+                    <object folder="7" file="0"/>
+                </key>
+            </soundline>
+        </animation>
+        <animation id="2" name="Jump" length="200" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="0"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="0"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="1" time="100">
+                    <bone_ref id="0" timeline="27" key="1"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="1"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="1"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="1"/>
+                    <bone_ref id="21" timeline="48" key="1"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="1"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="1"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="Head">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="20.574575" y="-5.773147" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="Neck">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-20.13961" y="-7.24026" angle="270"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="Body">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-0.517408" y="-3.2114" angle="270.309704"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="Hat">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" x="20.634333" y="-27.028679" angle="274.955534" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="Eye_Right">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="507.984081" y="225.880891" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="Eye_Left">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="514.969422" y="-258.435982" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="Mouth">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" x="116.96999" y="-18.377715" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="Arm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="7.688128" y="-10.240866" angle="2.219214" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="Arm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="26.492663" y="-0.786234" angle="2.114183" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="Forearm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="10.508108" y="9.678102" angle="356.649178" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="Forearm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="22.265922" y="20.322595" angle="355.72815"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="Hand_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="10.937493" y="9.887289" angle="90.33546" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="Hand_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="13.894907" y="7.01369" angle="89.175585" scale_x="-1"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="Finger_3_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="1.865348" y="2.544551" angle="0.905787" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="Finger_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="10.129087" y="3.490815" angle="1.10312"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="Finger_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="6.004489" y="5.611672" angle="3.423871" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="16" name="Thumb_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-6.647923" y="-1.568849" angle="358.014541"/>
+                </key>
+            </timeline>
+            <timeline id="17" name="Thumb_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-0.389084" y="-1.952796" angle="3.051431"/>
+                </key>
+            </timeline>
+            <timeline id="18" name="Finger_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.131131" y="4.899952" angle="2.310942" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="19" name="Finger_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="4.423107" y="5.009143" angle="1.769191"/>
+                </key>
+            </timeline>
+            <timeline id="20" name="Finger_3_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.846712" y="2.200933" angle="4.283654" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="21" name="Leg_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="50.050788" y="11.668784" angle="0.155041" scale_x="1.415622"/>
+                </key>
+            </timeline>
+            <timeline id="22" name="Leg_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="38.690111" y="13.24723" angle="0.272384" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="23" name="Leg_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-4.199236" y="2.350995" angle="357.363431" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="24" name="Leg_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-21.426547" y="2.281767" angle="359.34291" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="25" name="Foot_Left">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="15.926767" y="9.671739" angle="10.304846" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="26" name="Foot_Right">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="20.052541" y="9.408538" angle="8.746162" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="27" obj="0" name="bone_body" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-9.090909" y="-981.818182" angle="89.690296"/>
+                </key>
+                <key id="1" time="100" spin="0">
+                    <bone x="17.575758" y="-1355.151515" angle="89.690296"/>
+                </key>
+            </timeline>
+            <timeline id="28" obj="1" name="bone_neck" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="840.921376" y="-0" angle="0.309704"/>
+                </key>
+            </timeline>
+            <timeline id="29" obj="2" name="bone_head" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="168.181818" y="-0" angle="359.173676"/>
+                </key>
+            </timeline>
+            <timeline id="30" obj="3" name="bone_arm_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="757.065107" y="376.824962" angle="151.045839"/>
+                </key>
+            </timeline>
+            <timeline id="31" obj="4" name="bone_forearm_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="604.408734" y="-0" angle="14.162766"/>
+                </key>
+            </timeline>
+            <timeline id="32" obj="5" name="bone_hand_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="593.212295" angle="4.3168"/>
+                </key>
+            </timeline>
+            <timeline id="33" obj="6" name="bone_finger_3_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.358143" y="-109.715736" angle="355.529179"/>
+                </key>
+            </timeline>
+            <timeline id="34" obj="7" name="bone_finger_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="203.27179" y="1.701019" angle="359.898771"/>
+                </key>
+            </timeline>
+            <timeline id="35" obj="8" name="bone_finger_1_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.570771" y="107.802089" angle="10.784298"/>
+                </key>
+            </timeline>
+            <timeline id="36" obj="9" name="bone_thumb_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="116.945067" y="114.818793" angle="114.820541"/>
+                </key>
+            </timeline>
+            <timeline id="37" obj="10" name="bone_hat" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="717.750232" y="350.286509" angle="33.695003" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="38" obj="11" name="bone_arm_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="764.867731" y="-385.914568" angle="215.451374"/>
+                </key>
+            </timeline>
+            <timeline id="39" obj="12" name="bone_forearm_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="577.707066" y="-1.970082" angle="345.50237"/>
+                </key>
+            </timeline>
+            <timeline id="40" obj="13" name="bone_hand_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="616.600759" y="-7.390034" angle="2.548486"/>
+                </key>
+            </timeline>
+            <timeline id="41" obj="14" name="bone_finger_3_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="193.021401" y="115.982869" angle="2.809258"/>
+                </key>
+            </timeline>
+            <timeline id="42" obj="15" name="bone_finger_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="206.258148" y="20.265122" angle="357.705174"/>
+                </key>
+            </timeline>
+            <timeline id="43" obj="16" name="bone_ringer_1_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="189.858864" y="-88.867903" angle="344.46621"/>
+                </key>
+            </timeline>
+            <timeline id="44" obj="17" name="bone_thumb_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="132.98421" y="-110.801626" angle="253.187002"/>
+                </key>
+            </timeline>
+            <timeline id="45" obj="18" name="bone_leg_1_right" object_type="bone">
+                <key id="0">
+                    <bone x="-204.444444" y="-967.777778" angle="267.414366" scale_x="1"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="-197.777778" y="-1301.111111" angle="293.467707" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="46" obj="19" name="bone_leg_2_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="889.211042" y="-0.797204" angle="353.29479"/>
+                </key>
+                <key id="1" time="100">
+                    <bone x="889.211042" y="-0.797204" angle="291.50428"/>
+                </key>
+            </timeline>
+            <timeline id="47" obj="20" name="bone_foot_right" object_type="bone">
+                <key id="0">
+                    <bone x="952.101811" y="-1.463084" angle="90.794888"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="952.101811" y="-1.463084" angle="125.974171"/>
+                </key>
+            </timeline>
+            <timeline id="48" obj="21" name="bone_leg_1_left" object_type="bone">
+                <key id="0">
+                    <bone x="185" y="-970" angle="278.041394"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="225" y="-1330" angle="304.252761"/>
+                </key>
+            </timeline>
+            <timeline id="49" obj="22" name="bone_leg_2_left" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="897.616082" y="-3.220221" angle="346.826128"/>
+                </key>
+                <key id="1" time="100">
+                    <bone x="897.616082" y="-3.220221" angle="284.995528"/>
+                </key>
+            </timeline>
+            <timeline id="50" obj="23" name="bone_foot_left" object_type="bone">
+                <key id="0">
+                    <bone x="936.616205" y="-0.292054" angle="84.803711" scale_x="1"/>
+                </key>
+                <key id="1" time="100" spin="-1">
+                    <bone x="936.616205" y="-0.292054" angle="118.988821" scale_x="1"/>
+                </key>
+            </timeline>
+        </animation>
+        <animation id="3" name="Walk" length="200" interval="100">
+            <mainline>
+                <key id="0">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="0"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="0"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="0"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="0"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="1" time="40">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="1"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="0"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="1"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="1"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="2" time="80">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="2"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="1"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="2"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="2"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="3" time="120">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="3"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="2"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="3"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="3"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+                <key id="4" time="160">
+                    <bone_ref id="0" timeline="27" key="0"/>
+                    <bone_ref id="1" parent="0" timeline="28" key="0"/>
+                    <bone_ref id="2" parent="1" timeline="29" key="0"/>
+                    <bone_ref id="3" parent="2" timeline="37" key="0"/>
+                    <bone_ref id="4" parent="0" timeline="30" key="3"/>
+                    <bone_ref id="5" parent="4" timeline="31" key="0"/>
+                    <bone_ref id="6" parent="5" timeline="32" key="0"/>
+                    <bone_ref id="7" parent="6" timeline="33" key="0"/>
+                    <bone_ref id="8" parent="6" timeline="34" key="0"/>
+                    <bone_ref id="9" parent="6" timeline="35" key="0"/>
+                    <bone_ref id="10" parent="6" timeline="36" key="0"/>
+                    <bone_ref id="11" parent="0" timeline="38" key="2"/>
+                    <bone_ref id="12" parent="11" timeline="39" key="1"/>
+                    <bone_ref id="13" parent="12" timeline="40" key="0"/>
+                    <bone_ref id="14" parent="13" timeline="41" key="0"/>
+                    <bone_ref id="15" parent="13" timeline="42" key="0"/>
+                    <bone_ref id="16" parent="13" timeline="43" key="0"/>
+                    <bone_ref id="17" parent="13" timeline="44" key="0"/>
+                    <bone_ref id="18" timeline="45" key="4"/>
+                    <bone_ref id="19" parent="18" timeline="46" key="0"/>
+                    <bone_ref id="20" parent="19" timeline="47" key="0"/>
+                    <bone_ref id="21" timeline="48" key="4"/>
+                    <bone_ref id="22" parent="21" timeline="49" key="0"/>
+                    <bone_ref id="23" parent="22" timeline="50" key="0"/>
+                    <object_ref id="0" parent="1" timeline="1" key="0" z_index="0"/>
+                    <object_ref id="1" parent="2" timeline="0" key="0" z_index="1"/>
+                    <object_ref id="2" parent="2" timeline="6" key="0" z_index="2"/>
+                    <object_ref id="3" parent="2" timeline="4" key="0" z_index="3"/>
+                    <object_ref id="4" parent="2" timeline="5" key="0" z_index="4"/>
+                    <object_ref id="5" parent="3" timeline="3" key="0" z_index="5"/>
+                    <object_ref id="6" parent="17" timeline="17" key="0" z_index="6"/>
+                    <object_ref id="7" parent="13" timeline="11" key="0" z_index="7"/>
+                    <object_ref id="8" parent="14" timeline="20" key="0" z_index="8"/>
+                    <object_ref id="9" parent="15" timeline="19" key="0" z_index="9"/>
+                    <object_ref id="10" parent="16" timeline="18" key="0" z_index="10"/>
+                    <object_ref id="11" parent="12" timeline="10" key="0" z_index="11"/>
+                    <object_ref id="12" parent="11" timeline="7" key="0" z_index="12"/>
+                    <object_ref id="13" parent="22" timeline="24" key="0" z_index="13"/>
+                    <object_ref id="14" parent="23" timeline="25" key="0" z_index="14"/>
+                    <object_ref id="15" parent="21" timeline="22" key="0" z_index="15"/>
+                    <object_ref id="16" parent="19" timeline="23" key="0" z_index="16"/>
+                    <object_ref id="17" parent="20" timeline="26" key="0" z_index="17"/>
+                    <object_ref id="18" parent="18" timeline="21" key="0" z_index="18"/>
+                    <object_ref id="19" parent="0" timeline="2" key="0" z_index="19"/>
+                    <object_ref id="20" parent="10" timeline="16" key="0" z_index="20"/>
+                    <object_ref id="21" parent="6" timeline="12" key="0" z_index="21"/>
+                    <object_ref id="22" parent="5" timeline="9" key="0" z_index="22"/>
+                    <object_ref id="23" parent="4" timeline="8" key="0" z_index="23"/>
+                    <object_ref id="24" parent="7" timeline="13" key="0" z_index="24"/>
+                    <object_ref id="25" parent="8" timeline="14" key="0" z_index="25"/>
+                    <object_ref id="26" parent="9" timeline="15" key="0" z_index="26"/>
+                </key>
+            </mainline>
+            <timeline id="0" name="Head">
+                <key id="0" spin="0">
+                    <object folder="0" file="0" x="20.574575" y="-5.773147" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="1" name="Neck">
+                <key id="0" spin="0">
+                    <object folder="0" file="1" x="-20.13961" y="-7.24026" angle="270"/>
+                </key>
+            </timeline>
+            <timeline id="2" name="Body">
+                <key id="0" spin="0">
+                    <object folder="1" file="0" x="-0.517408" y="-3.2114" angle="270.309704"/>
+                </key>
+            </timeline>
+            <timeline id="3" name="Hat">
+                <key id="0" spin="0">
+                    <object folder="2" file="0" x="20.634333" y="-27.028679" angle="274.955534" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="4" name="Eye_Right">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="507.984081" y="225.880891" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="5" name="Eye_Left">
+                <key id="0" spin="0">
+                    <object folder="3" file="0" x="514.969422" y="-258.435982" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="6" name="Mouth">
+                <key id="0" spin="0">
+                    <object folder="4" file="0" x="116.96999" y="-18.377715" angle="270.826324"/>
+                </key>
+            </timeline>
+            <timeline id="7" name="Arm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="7.688128" y="-10.240866" angle="2.219214" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="8" name="Arm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="26.492663" y="-0.786234" angle="2.114183" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="9" name="Forearm_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="10.508108" y="9.678102" angle="356.649178" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="10" name="Forearm_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="22.265922" y="20.322595" angle="355.72815"/>
+                </key>
+            </timeline>
+            <timeline id="11" name="Hand_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="10.937493" y="9.887289" angle="90.33546" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="12" name="Hand_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="1" x="13.894907" y="7.01369" angle="89.175585" scale_x="-1"/>
+                </key>
+            </timeline>
+            <timeline id="13" name="Finger_3_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="1.865348" y="2.544551" angle="0.905787" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="14" name="Finger_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="10.129087" y="3.490815" angle="1.10312"/>
+                </key>
+            </timeline>
+            <timeline id="15" name="Finger_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="6.004489" y="5.611672" angle="3.423871" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="16" name="Thumb_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-6.647923" y="-1.568849" angle="358.014541"/>
+                </key>
+            </timeline>
+            <timeline id="17" name="Thumb_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="-0.389084" y="-1.952796" angle="3.051431"/>
+                </key>
+            </timeline>
+            <timeline id="18" name="Finger_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.131131" y="4.899952" angle="2.310942" scale_x="1" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="19" name="Finger_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="4.423107" y="5.009143" angle="1.769191"/>
+                </key>
+            </timeline>
+            <timeline id="20" name="Finger_3_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="3" x="3.846712" y="2.200933" angle="4.283654" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="21" name="Leg_1_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="50.050788" y="11.668784" angle="0.155041" scale_x="1.415622"/>
+                </key>
+            </timeline>
+            <timeline id="22" name="Leg_1_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="0" x="38.690111" y="13.24723" angle="0.272384" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="23" name="Leg_2_Right">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-4.199236" y="2.350995" angle="357.363431" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="24" name="Leg_2_Left">
+                <key id="0" spin="0">
+                    <object folder="5" file="2" x="-21.426547" y="2.281767" angle="359.34291" scale_x="1.41562" scale_y="1"/>
+                </key>
+            </timeline>
+            <timeline id="25" name="Foot_Left">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="15.926767" y="9.671739" angle="10.304846" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="26" name="Foot_Right">
+                <key id="0" spin="0">
+                    <object folder="6" file="0" x="20.052541" y="9.408538" angle="8.746162" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="27" obj="0" name="bone_body" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="-9.090909" y="-981.818182" angle="89.690296"/>
+                </key>
+            </timeline>
+            <timeline id="28" obj="1" name="bone_neck" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="840.921376" y="-0" angle="0.309704"/>
+                </key>
+            </timeline>
+            <timeline id="29" obj="2" name="bone_head" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="168.181818" y="-0" angle="359.173676"/>
+                </key>
+            </timeline>
+            <timeline id="30" obj="3" name="bone_arm_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="757.065107" y="376.824962" angle="151.045839"/>
+                </key>
+                <key id="1" time="40">
+                    <bone x="757.065107" y="376.824962" angle="129.584222"/>
+                </key>
+                <key id="2" time="80">
+                    <bone x="757.065107" y="376.824962" angle="189.820061"/>
+                </key>
+                <key id="3" time="120" spin="-1">
+                    <bone x="757.065107" y="376.824962" angle="238.257192"/>
+                </key>
+            </timeline>
+            <timeline id="31" obj="4" name="bone_forearm_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="604.408734" y="-0" angle="14.162766"/>
+                </key>
+            </timeline>
+            <timeline id="32" obj="5" name="bone_hand_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="593.212295" angle="4.3168"/>
+                </key>
+            </timeline>
+            <timeline id="33" obj="6" name="bone_finger_3_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.358143" y="-109.715736" angle="355.529179"/>
+                </key>
+            </timeline>
+            <timeline id="34" obj="7" name="bone_finger_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="203.27179" y="1.701019" angle="359.898771"/>
+                </key>
+            </timeline>
+            <timeline id="35" obj="8" name="bone_finger_1_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="201.570771" y="107.802089" angle="10.784298"/>
+                </key>
+            </timeline>
+            <timeline id="36" obj="9" name="bone_thumb_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="116.945067" y="114.818793" angle="114.820541"/>
+                </key>
+            </timeline>
+            <timeline id="37" obj="10" name="bone_hat" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="717.750232" y="350.286509" angle="33.695003" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="38" obj="11" name="bone_arm_left" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="764.867731" y="-385.914568" angle="215.451374"/>
+                </key>
+                <key id="1" time="80" spin="-1">
+                    <bone x="764.867731" y="-385.914568" angle="158.355302"/>
+                </key>
+                <key id="2" time="120">
+                    <bone x="764.867731" y="-385.914568" angle="117.275418"/>
+                </key>
+            </timeline>
+            <timeline id="39" obj="12" name="bone_forearm_left" object_type="bone">
+                <key id="0">
+                    <bone x="577.707066" y="-1.970082" angle="345.50237"/>
+                </key>
+                <key id="1" time="40" spin="-1">
+                    <bone x="577.707066" y="-1.970082" angle="27.222679"/>
+                </key>
+            </timeline>
+            <timeline id="40" obj="13" name="bone_hand_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="616.600759" y="-7.390034" angle="2.548486"/>
+                </key>
+            </timeline>
+            <timeline id="41" obj="14" name="bone_finger_3_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="193.021401" y="115.982869" angle="2.809258"/>
+                </key>
+            </timeline>
+            <timeline id="42" obj="15" name="bone_finger_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="206.258148" y="20.265122" angle="357.705174"/>
+                </key>
+            </timeline>
+            <timeline id="43" obj="16" name="bone_ringer_1_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="189.858864" y="-88.867903" angle="344.46621"/>
+                </key>
+            </timeline>
+            <timeline id="44" obj="17" name="bone_thumb_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="132.98421" y="-110.801626" angle="253.187002"/>
+                </key>
+            </timeline>
+            <timeline id="45" obj="18" name="bone_leg_1_right" object_type="bone">
+                <key id="0" spin="-1">
+                    <bone x="-204.444444" y="-967.777778" angle="267.414366" scale_x="1"/>
+                </key>
+                <key id="1" time="40">
+                    <bone x="-204.444444" y="-967.777778" angle="246.404242" scale_x="1"/>
+                </key>
+                <key id="2" time="80">
+                    <bone x="-204.444444" y="-967.777778" angle="275.70861" scale_x="1"/>
+                </key>
+                <key id="3" time="120" spin="-1">
+                    <bone x="-204.444444" y="-967.777778" angle="310.116299" scale_x="1"/>
+                </key>
+                <key id="4" time="160" spin="-1">
+                    <bone x="-204.444444" y="-967.777778" angle="288.534248" scale_x="1"/>
+                </key>
+            </timeline>
+            <timeline id="46" obj="19" name="bone_leg_2_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="889.211042" y="-0.797204" angle="353.29479"/>
+                </key>
+            </timeline>
+            <timeline id="47" obj="20" name="bone_foot_right" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="952.101811" y="-1.463084" angle="90.794888"/>
+                </key>
+            </timeline>
+            <timeline id="48" obj="21" name="bone_leg_1_left" object_type="bone">
+                <key id="0">
+                    <bone x="185" y="-970" angle="278.041394"/>
+                </key>
+                <key id="1" time="40" spin="-1">
+                    <bone x="185" y="-970" angle="307.651464"/>
+                </key>
+                <key id="2" time="80" spin="-1">
+                    <bone x="185" y="-970" angle="264.128521"/>
+                </key>
+                <key id="3" time="120">
+                    <bone x="185" y="-970" angle="237.321591"/>
+                </key>
+                <key id="4" time="160">
+                    <bone x="185" y="-970" angle="259.915521"/>
+                </key>
+            </timeline>
+            <timeline id="49" obj="22" name="bone_leg_2_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="897.616082" y="-3.220221" angle="346.826128"/>
+                </key>
+            </timeline>
+            <timeline id="50" obj="23" name="bone_foot_left" object_type="bone">
+                <key id="0" spin="0">
+                    <bone x="936.616205" y="-0.292054" angle="84.803711" scale_x="1"/>
+                </key>
+            </timeline>
+        </animation>
+    </entity>
+</spriter_data>

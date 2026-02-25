@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cn2gvu30bslxp"]
+
+[ext_resource type="Texture2D" uid="uid://c6ax274gqmbhv" path="res://assets/sprites/spr_bone.png" id="1_h6ah3"]
+
+[node name="bone" type="Sprite2D"]
+texture = ExtResource("1_h6ah3")
+offset = Vector2(16, 0)
