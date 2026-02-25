@@ -3,31 +3,35 @@
 A Godot plugin that imports Spriter (.scon) models and converts them into playable Godot scenes.
 ```
 ⚠️ Work in progress
-This plugin currently supports skeletons, sprites, and simple animations.
+This plugin currently supports skeletons, sprites, basic animations, and soundline playback.
 ```
 # Features
 
 - Imports Spriter (.scon) models
 
-- Creates a Godot scene from the Spriter model
+- Generates a ready-to-use Godot scene
 
 - Supports:
 
-  - Skeleton hierarchy
+  - Skeleton hierarchy implemented with *Node2D*
 
   - Sprites
 
   - Simple animations
+ 
+  - Soundline playback
 
-- Animations are played using Godot’s AnimationPlayer
+- Animations are driven by Godot’s *AnimationPlayer*
 
-- Compatible with animation signals such as animation_finished
+- Compatible with animation signals such as *animation_finished*
 
 # Current Limitations
 
-- ❌ Advanced animation features may not work yet
+- ❌ Advanced animation features are not fully supported yet
 
-- ❌ Complex constraints are not implemented
+- ❌ Constraints and complex deformation systems are not implemented
+  
+- ❌ Some complex rigs may not perfectly match Spriter’s runtime behavior
 
 # Installation
 
@@ -56,9 +60,11 @@ res://assets/sprite/SPRITER_MODEL/
 
 The generated scene contains:
 
-- A *Skeleton2D*
+- A root *Node2D*
+  
+- A *skeleton* node
 
-- An *AnimationPlayer* inside the skeleton
+- An *AnimationPlayer*
 
 You can control animations directly via the *AnimationPlayer*.
 
@@ -90,9 +96,9 @@ func _animation_end(anim_name : String) -> void:
 ```
 # Notes
 
-- If an animation does not loop, you can use the animation_finished signal to chain animations.
+- If an animation does not loop, you can use the *animation_finished* signal to chain animations.
 
-- Loop behavior can be controlled via Animation.loop_mode.
+- Loop behavior can be controlled via *Animation.loop_mode*.
 
 # Godot Version
 
@@ -102,8 +108,10 @@ func _animation_end(anim_name : String) -> void:
 
 - Planned improvements:
 
-  - Better animation accuracy
+  - Improved animation accuracy
 
-  - Support for more Spriter features
+  - Better compatibility with complex Spriter rigs
 
-  - Bug fixes and optimizations
+  - Support for additional Spriter features
+ 
+  - Bug fixes and performance optimizations
